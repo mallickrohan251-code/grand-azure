@@ -110,16 +110,9 @@ grand-azure-design/
 3. Click **Drafts → Import file** and select `grand_azure.fig`.
 4. The file opens with all 5 pages ready to view.
 
-## Team
 
-| Name | Role |
-|------|------|
-| _Your Name_ | UI/UX Designer |
-| _Teammate_ | Frontend Developer |
-| _Teammate_ | Backend Developer |
-
-**College:** _add college name_
-**Course:** _add course and semester_
+**College:** _brainware university_
+**Course:** _Fullstack development II_
 
 ---
 
