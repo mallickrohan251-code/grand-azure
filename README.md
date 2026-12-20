@@ -4,7 +4,7 @@ UI/UX design for **Grand Azure Hotel & Resort**, a hotel booking website for a l
 
 > **My role:** UI/UX Designer
 > **Project type:** College group project
-> **Live website:** [grandazure.onrender.com](https://grandazure.onrender.com/)
+> **Live link:https://www.figma.com/design/tv6KeGA2za1UD6jtQx7voe/grand-azure?node-id=1-287&t=6C9cDpX6Eq2lIULY-1)
 
 ---
 
